@@ -12,7 +12,7 @@ How to start a new project from this template. Delete this file once done.
 | [`CLAUDE.md`](CLAUDE.md) | Imports `AGENTS.md` for Claude Code; adds tool specifics. |
 | [`README.md`](README.md) | Project README skeleton. |
 | [`.github/`](.github/) | The CI gate and the PR template. |
-| [`.claude/`](.claude/) | Permissions, the cloud-session hook, and the `ask-me` / `grill-me` skills. |
+| [`.claude/`](.claude/) | Permissions, the cloud-session hook, and the `ask-me`, `grill-me`, `next-subissue`, `sentinel`, and `evaluate` skills. |
 
 ## Conventions
 
